@@ -1,6 +1,6 @@
 # 高分辨率 GUI 点击定位
 
-Liu Chen · [当前论文 PDF](main.pdf) 的一次性摘要
+Liu Chen · [当前论文 PDF](gui_click_grid.pdf) 的一次性摘要
 
 ## 问题与方法
 
